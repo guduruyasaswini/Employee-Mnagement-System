@@ -1,0 +1,31 @@
+{% extends 'app/base.html' %}
+
+{% block body_block %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HR Dashboard</title>
+    
+</head>
+<body>
+
+<div class="container p-5 text-center">
+
+  <a href="/employee"><button class="dashboard-btn btn btn-primary">ADD EMPLOYEE</button></a>
+
+    <a href="/dataemp"><button class="dashboard-btn btn btn-success">VIEW EMP DATA</button></a>
+
+    <a href="/create/"><button class="dashboard-btn  btn btn-secondary">ADD LATEST NEWS</button></a>
+
+    <a href="/calendar/"><button class="dashboard-btn btn btn-info">ADD YEAR CALENDER</button></a>
+
+    <a href="/jobopening/"><button class="dashboard-btn btn btn-danger single">JOB OPENINGS</button></a>
+
+</div>
+
+</body>
+</html>
+
+
+{% endblock %}

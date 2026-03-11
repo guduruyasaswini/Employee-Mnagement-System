@@ -1,0 +1,49 @@
+{% extends 'app/base.html' %}
+
+
+{% block body_block %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container p-5 text-center">
+
+        <h2>Latestnews List</h2>
+        <ul>
+            {% for i in latestnews_list %}
+
+           
+                <h2><a href="/detail/{{i.id}}">{{i.title}}</a></h2>
+                
+            
+
+            {% endfor %}
+        </ul>
+
+        <button><a href="/create">Create a New Latestnews</a></button>
+     
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
+
+{% endblock %}

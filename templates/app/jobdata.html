@@ -1,0 +1,52 @@
+{% extends 'app/base.html' %}
+
+
+{% block body_block %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Openings</title>
+</head>
+
+<body>
+
+    <div class="container p-5 text-center">
+
+        <h2 align="center">JOB OPENINGS</h2>
+
+        <table class="table table-bordered" border="1" cellpadding="10" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Role</th>
+                    <th>Experience</th>
+                    <th>Skills</th>
+                    <th>Current CTC</th>
+                    <th>Notice Period</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for i in data %}
+                <tr>
+                    <td>{{ i.role }}</td>
+                    <td>{{ i.experience }}</td>
+                    <td>{{ i.skills }}</td>
+                    <td>{{ i.current_ctc }}</td>
+                    <td>{{ i.notice_period }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+
+
+
+</body>
+
+
+</html>
+{% endblock %}

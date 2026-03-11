@@ -1,0 +1,37 @@
+{% extends 'app/base.html' %}
+
+
+{% block body_block %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container p-5 text-center">
+
+        <h2>Details of Latestnews</h2>
+        <p>Title: {{latestnews.title}}</p>
+        <p>Details: {{latestnews.details}}</p>
+
+           <button><a href="/list/">Backto List</a></button>
+        <button><a href="/lupdate/{{latestnews.pk}}/">Update</a></button>
+        <button><a href="/sdelete/{{latestnews.pk}}/">Delete</a></button>
+
+     
+
+
+    </div>
+
+
+
+</body>
+
+</html>
+{% endblock %}

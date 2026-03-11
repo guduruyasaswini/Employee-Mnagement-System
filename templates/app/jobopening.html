@@ -1,0 +1,23 @@
+{% extends 'app/base.html' %}
+{% block body_block %}
+<div class="container-fluid">
+    <div class="form-section py-5">
+        <h2 class="text-center">Job Opening Registration</h2>
+
+        <div class=" mx-auto shadow col-lg-6 p-5 text-center">
+
+            <form method="POST">
+
+                {% csrf_token %}
+                {{f.as_p}}
+
+                <a href="/jobopening/"><button type="submit" class="btn btn-primary">Submit</button></a>
+            </form>
+
+
+
+        </div>
+
+
+    </div>
+    {% endblock %}
